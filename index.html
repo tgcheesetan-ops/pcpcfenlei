@@ -1,14 +1,26 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
+    <!-- 适配移动端 -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0D0F14" />
-    <meta name="description" content="光影库 - 智能照片整理APP" />
-    <title>光影库</title>
+    <!-- 网页标题，可自行修改 -->
+    <title>光影库 - 照片管理工具</title>
+    
+    <!-- 可选：添加 favicon 图标（如果有） -->
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    
+    <!-- 可选：PWA 配置 -->
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="简单易用的照片分类管理工具" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
   </head>
   <body>
-    <noscript>请启用 JavaScript 来使用此应用。</noscript>
+    <!-- 禁用 JavaScript 时的提示 -->
+    <noscript>你需要启用 JavaScript 来运行此应用。</noscript>
+    
+    <!-- React 应用挂载的根节点（核心） -->
     <div id="root"></div>
   </body>
 </html>
